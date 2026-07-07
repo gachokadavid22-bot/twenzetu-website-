@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Twenzetu Events Tours & Travel — Let's Explore Together</title>
+  <meta name="description" content="Kenya's premier adventure community. Hikes, safaris, road trips, camping & group travel across Kenya and beyond. Join Twenzetu today." />
+  <meta name="keywords" content="Kenya tours, Maasai Mara safari, Mt Longonot hike, Diani beach trip, camping Kenya, adventure travel Nairobi, group tours Kenya, Twenzetu" />
+  <meta property="og:title" content="Twenzetu Events Tours & Travel" />
+  <meta property="og:description" content="Travel Together. Explore Further. Kenya's fastest-growing adventure community." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=1200&q=85" />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"TravelAgency",
+    "name":"Twenzetu Events Tours & Travel",
+    "description":"Kenya's premier adventure travel community offering hikes, safaris, camping, cycling, and group travel experiences.",
+    "url":"https://www.twenzetu.co.ke",
+    "telephone":"+254748400871",
+    "email":"info@twenzetu.co.ke",
+    "address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},
+    "sameAs":["https://instagram.com/twenzetu__events","https://facebook.com/twenzetuevents"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+/* Twenzetu Events — production stylesheet */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --forest:#0F3D2B;--forest-mid:#154f38;--orange:#F28C28;--orange-dark:#d97a1a;--sky:#4DA8DA;
+  --sand:#F7F4EE;--white:#FFFFFF;--dark:#141414;--charcoal:#2C2C2C;--muted:#6B7280;
+  --radius:18px;--radius-sm:10px;
+  --shadow-sm:0 2px 20px rgba(0,0,0,.06);--shadow-md:0 18px 48px rgba(0,0,0,.1);--shadow-lg:0 24px 60px rgba(0,0,0,.13);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--sand);color:var(--dark);overflow-x:hidden}
+.container{max-width:1200px;margin:0 auto;padding:0 1.5rem}
+section{padding:6rem 0}
+img{display:block;max-width:100%}
+a{-webkit-tap-highlight-color:transparent}
+
+/* ── Utility: display headings ── */
+.font-display{font-family:'Space Grotesk',sans-serif;font-weight:700}
+.section-label{display:inline-block;color:var(--orange);font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.7rem}
+.section-title{font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;line-height:1.12;color:var(--dark);letter-spacing:-.02em}
+.section-title em{color:var(--orange);font-style:normal}
+.section-sub{font-size:1.04rem;color:var(--muted);max-width:560px;line-height:1.7;margin-top:.8rem}
+.section-header{margin-bottom:3.5rem}
+.section-header.center{text-align:center}
+.section-header.center .section-sub{margin:.8rem auto 0}
+
+/* ── Utility: pill buttons (nav-wa, btn-*, gal/dest tabs) ── */
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 2rem;border-radius:50px;font-weight:700;font-size:.94rem;text-decoration:none;border:none;cursor:pointer;transition:all .25s;font-family:inherit}
+.btn-primary{background:var(--orange);color:var(--white)}
+.btn-primary:hover{background:var(--orange-dark);transform:translateY(-2px);box-shadow:0 12px 32px rgba(242,140,40,.45)}
+.btn-outline{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.55);color:var(--white)}
+.btn-outline:hover{background:rgba(255,255,255,.2);border-color:var(--white)}
+.btn-green{background:#25D366;color:var(--white)}
+.btn-green:hover{background:#1ebe5c;transform:translateY(-2px)}
+.btn-white{background:var(--white);color:var(--orange)}
+.btn-white:hover{background:var(--forest);color:var(--white)}
+.btn-book{background:var(--forest);color:var(--white);padding:.55rem 1.25rem;font-size:.83rem}
+.btn-book:hover,.btn-book.on-dark:hover{background:var(--orange)}
+.btn-book.on-dark{background:var(--orange)}
+.btn-submit{width:100%;background:var(--forest);color:var(--white);padding:.95rem;border-radius:50px;border:none;font-size:.98rem;font-weight:700;cursor:pointer;transition:all .25s;font-family:inherit}
+.btn-submit:hover{background:var(--orange)}
+
+.pill-toggle{padding:.5rem 1.15rem;border-radius:50px;border:1.5px solid #e2e8f0;background:none;font-size:.85rem;font-weight:600;cursor:pointer;transition:all .2s;color:var(--muted);font-family:inherit}
+.pill-toggle.active,.pill-toggle:hover{background:var(--forest);color:var(--white);border-color:var(--forest)}
+.pill-toggle.dark{border-color:rgba(255,255,255,.2);color:rgba(255,255,255,.65)}
+.pill-toggle.dark.active,.pill-toggle.dark:hover{background:var(--orange);border-color:var(--orange);color:var(--white)}
+
+/* ── Utility: hover-lift card ── */
+.card-lift{transition:transform .3s,box-shadow .3s}
+.card-lift:hover{transform:translateY(-5px)}
+
+/* ── Utility: progress track ── */
+.track{height:4px;border-radius:2px;overflow:hidden;margin-bottom:.4rem}
+.track-light{background:#e9ecef}
+.track-dark{background:rgba(255,255,255,.15)}
+.fill{height:100%;border-radius:2px;transition:width 1.2s ease}
+.fill-orange{background:var(--orange)}
+.fill-red{background:#e53935}
+.fill-green{background:#27ae60}
+.track-label{font-size:.73rem;margin-bottom:1.1rem}
+.track-label.light{color:var(--muted)}
+.track-label.dark{color:rgba(255,255,255,.5)}
+
+/* ── NAVBAR ── */
+nav.site-nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.1rem 2.5rem;display:flex;align-items:center;justify-content:space-between;transition:all .4s ease}
+nav.site-nav.scrolled{background:rgba(11,41,26,.97);backdrop-filter:blur(24px);padding:.75rem 2.5rem;box-shadow:0 4px 40px rgba(0,0,0,.35)}
+.nav-logo{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;font-weight:700;color:var(--white);text-decoration:none}
+.nav-logo em{color:var(--orange);font-style:normal}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,.82);text-decoration:none;font-size:.88rem;font-weight:500;letter-spacing:.02em;transition:color .2s}
+.nav-links a:hover{color:var(--orange)}
+.nav-wa{background:#25D366;color:var(--white)!important;padding:.52rem 1.15rem;border-radius:50px;font-weight:700!important;font-size:.84rem!important;transition:background .2s!important;display:inline-flex;align-items:center;gap:.4rem}
+.nav-wa:hover{background:#1ebe5c!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);border-radius:2px}
+.mobile-menu{display:none;position:fixed;top:0;right:-100%;width:290px;height:100vh;background:var(--forest);z-index:2000;transition:right .35s ease;flex-direction:column;padding:5.5rem 2rem 2rem;box-shadow:-10px 0 50px rgba(0,0,0,.5)}
+.mobile-menu.open{right:0}
+.mobile-menu a{color:rgba(255,255,255,.88);text-decoration:none;font-size:1.05rem;font-weight:500;padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.1);display:block;transition:color .2s}
+.mobile-menu a:hover{color:var(--orange)}
+.mob-wa-btn{margin-top:1.5rem;background:#25D366!important;border-radius:10px!important;padding:.9rem 1.5rem!important;text-align:center!important;border:none!important;font-weight:700!important;color:var(--white)!important}
+.mob-contact-info{margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.1)}
+.mob-contact-info p{color:rgba(255,255,255,.55);font-size:.78rem;margin-bottom:.35rem}
+.mob-contact-info a{color:var(--orange);font-size:.88rem;font-weight:600;border:none;padding:0}
+.close-menu{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:var(--white);font-size:1.5rem;cursor:pointer}
+.overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:1999}
+.overlay.show{display:block}
+
+/* ── HERO ── */
+.hero{position:relative;height:100vh;min-height:720px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.28) 0%,rgba(11,41,26,.72) 100%),url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=1920&q=90&fit=crop') center/cover no-repeat;animation:slowZoom 24s ease-in-out infinite alternate}
+@keyframes slowZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero-content{position:relative;z-index:10;text-align:center;padding:0 1.5rem;max-width:880px;animation:fadeUp 1s ease .25s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+.hero-eyebrow{display:inline-block;background:rgba(242,140,40,.18);border:1px solid rgba(242,140,40,.55);color:var(--orange);font-size:.77rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.42rem 1.15rem;border-radius:50px;margin-bottom:1.6rem}
+.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.8rem,7vw,5.6rem);font-weight:700;color:var(--white);line-height:1.04;letter-spacing:-.025em;margin-bottom:1.3rem}
+.hero h1 em{color:var(--orange);font-style:normal}
+.hero p{font-size:clamp(1rem,2vw,1.2rem);color:rgba(255,255,255,.83);max-width:580px;margin:0 auto 2.6rem;line-height:1.7}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.hero-stats{position:absolute;bottom:0;left:0;right:0;background:rgba(11,41,26,.92);backdrop-filter:blur(24px);border-top:1px solid rgba(255,255,255,.1);display:flex;justify-content:center}
+.stat-item{flex:1;max-width:200px;text-align:center;padding:1.5rem 1rem;border-right:1px solid rgba(255,255,255,.1)}
+.stat-item:last-child{border-right:none}
+.stat-num{font-family:'Space Grotesk',sans-serif;font-size:2.1rem;font-weight:700;color:var(--orange)}
+.stat-label{font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.2rem;letter-spacing:.02em}
+.scroll-cue{position:absolute;bottom:90px;left:50%;transform:translateX(-50%);z-index:10;display:flex;flex-direction:column;align-items:center;gap:6px;animation:bounce 2.2s ease infinite}
+.scroll-cue span{color:rgba(255,255,255,.55);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
+.scroll-arr{width:18px;height:18px;border-right:2px solid rgba(255,255,255,.45);border-bottom:2px solid rgba(255,255,255,.45);transform:rotate(45deg)}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+
+/* ── TRUST BAR ── */
+.trust-bar{background:var(--white);border-bottom:1px solid rgba(0,0,0,.07);padding:1.2rem 0}
+.trust-inner{display:flex;align-items:center;justify-content:center;gap:2.5rem;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--muted);font-weight:500}
+.trust-icon{font-size:1rem}
+
+/* ── ABOUT ── */
+.about-section{background:var(--sand)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-visual{position:relative;height:520px}
+.about-main{position:absolute;top:0;left:0;width:74%;height:86%;object-fit:cover;border-radius:var(--radius);box-shadow:0 24px 60px rgba(0,0,0,.22)}
+.about-accent{position:absolute;bottom:0;right:0;width:52%;height:52%;object-fit:cover;border-radius:var(--radius);box-shadow:0 20px 50px rgba(0,0,0,.2);border:4px solid var(--sand)}
+.about-badge{position:absolute;top:44%;left:56%;z-index:10;background:var(--orange);color:var(--white);border-radius:16px;padding:1.2rem 1.3rem;text-align:center;box-shadow:0 12px 36px rgba(242,140,40,.45)}
+.about-badge strong{font-family:'Space Grotesk',sans-serif;font-size:2.1rem;display:block;line-height:1}
+.about-badge span{font-size:.72rem;opacity:.92;letter-spacing:.04em}
+.values-list{list-style:none;margin-top:1.6rem}
+.values-list li{display:flex;align-items:center;gap:.8rem;font-size:.94rem;color:var(--charcoal);padding:.55rem 0;border-bottom:1px solid rgba(0,0,0,.07)}
+.values-list li:last-child{border:none}
+.chk{color:var(--forest);font-weight:800;font-size:1rem}
+
+/* ── ADVENTURE / CARD GRIDS ── */
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:1.5rem}
+.adv-card{background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid rgba(0,0,0,.06);cursor:pointer}
+.adv-card:hover{box-shadow:var(--shadow-lg)}
+.adv-card:hover .adv-img img{transform:scale(1.08)}
+.adv-img{height:230px;overflow:hidden;position:relative}
+.adv-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.adv-badge{position:absolute;top:12px;left:12px;background:rgba(11,41,26,.88);color:var(--white);font-size:.7rem;font-weight:700;padding:.3rem .8rem;border-radius:50px;letter-spacing:.06em}
+.diff-badge{position:absolute;top:12px;right:12px;font-size:.7rem;font-weight:700;padding:.3rem .8rem;border-radius:50px}
+.diff-easy{background:rgba(39,174,96,.9);color:var(--white)}
+.diff-mod{background:rgba(242,140,40,.92);color:var(--white)}
+.diff-hard{background:rgba(220,53,69,.9);color:var(--white)}
+.adv-body{padding:1.4rem}
+.adv-body h3{font-family:'Space Grotesk',sans-serif;font-size:1.12rem;font-weight:700;color:var(--dark);margin-bottom:.5rem}
+.adv-meta{display:flex;gap:.9rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-bottom:1rem}
+.adv-foot{display:flex;align-items:center;justify-content:space-between}
+.price{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;color:var(--forest)}
+.price span{font-size:.78rem;font-weight:400;color:var(--muted)}
+
+/* ── UPCOMING TRIPS ── */
+.upcoming-section{background:var(--forest)}
+.upcoming-section .section-title{color:var(--white)}
+.upcoming-section .section-sub{color:rgba(255,255,255,.62)}
+.trips-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.25rem}
+.trip-card{background:rgba(255,255,255,.065);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden;backdrop-filter:blur(10px);transition:all .3s}
+.trip-card:hover{background:rgba(255,255,255,.1);transform:translateY(-5px)}
+.trip-img{height:200px;overflow:hidden;position:relative}
+.trip-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.trip-card:hover .trip-img img{transform:scale(1.08)}
+.trip-body{padding:1.6rem}
+.trip-date{display:inline-block;background:var(--orange);color:var(--white);font-size:.73rem;font-weight:700;padding:.32rem .85rem;border-radius:50px;margin-bottom:1rem;letter-spacing:.05em}
+.trip-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:.7rem}
+.trip-info{display:flex;gap:1.2rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.trip-info span{font-size:.8rem;color:rgba(255,255,255,.62);display:flex;align-items:center;gap:.3rem}
+.countdown{display:flex;gap:.5rem;margin-bottom:1.25rem}
+.cnt-box{flex:1;background:rgba(0,0,0,.28);border-radius:8px;text-align:center;padding:.6rem .3rem}
+.cnt-n{font-family:'Space Grotesk',sans-serif;font-size:1.3rem;font-weight:700;color:var(--orange);display:block}
+.cnt-l{font-size:.62rem;color:rgba(255,255,255,.48);text-transform:uppercase;letter-spacing:.08em}
+.trip-foot{display:flex;align-items:center;justify-content:space-between}
+.trip-price{font-family:'Space Grotesk',sans-serif;font-size:1.28rem;font-weight:700;color:var(--orange)}
+.trip-date-row{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.trip-date-row .trip-date{margin-bottom:0}
+.trip-badge{display:inline-block;font-size:.68rem;font-weight:700;padding:.3rem .75rem;border-radius:50px;letter-spacing:.04em;text-transform:uppercase}
+.trip-badge-soon{background:#e53935;color:var(--white);animation:badgePulse 1.8s ease infinite}
+.trip-badge-departed{background:rgba(255,255,255,.15);color:rgba(255,255,255,.65)}
+@keyframes badgePulse{0%,100%{opacity:1}50%{opacity:.55}}
+.countdown.urgent .cnt-n{color:#ff5a4e}
+.countdown.urgent .cnt-box{background:rgba(255,90,78,.16)}
+.trip-status-line{display:flex;align-items:center;justify-content:center;gap:.6rem;background:rgba(0,0,0,.28);border-radius:10px;padding:.9rem;margin-bottom:1.25rem;font-size:.85rem;color:rgba(255,255,255,.72);font-weight:600}
+.btn-book.disabled{background:rgba(255,255,255,.12);color:rgba(255,255,255,.45);cursor:not-allowed;pointer-events:none}
+.btn-book.disabled:hover{background:rgba(255,255,255,.12)}
+
+/* ── WHY ── */
+.why-section{background:var(--sand)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem}
+.why-card{background:var(--white);border-radius:var(--radius);padding:2rem 1.6rem;text-align:center;box-shadow:var(--shadow-sm);border:1px solid rgba(0,0,0,.05)}
+.why-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);border-color:var(--orange)}
+.why-icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,rgba(15,61,43,.1),rgba(242,140,40,.15));display:flex;align-items:center;justify-content:center;margin:0 auto 1.25rem;font-size:1.55rem}
+.why-card h3{font-family:'Space Grotesk',sans-serif;font-size:.98rem;font-weight:700;margin-bottom:.5rem}
+.why-card p{font-size:.86rem;color:var(--muted);line-height:1.65}
+
+/* ── DESTINATIONS ── */
+.destinations-section{background:var(--white)}
+.dest-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.dest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
+.dest-card{border-radius:var(--radius);overflow:hidden;position:relative;cursor:pointer;height:290px}
+.dest-card img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.dest-card:hover img{transform:scale(1.07)}
+.dest-over{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78) 0%,rgba(0,0,0,.1) 55%,transparent 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.4rem}
+.dest-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.12rem;font-weight:700;color:var(--white);margin-bottom:.25rem}
+.dest-card p{font-size:.78rem;color:rgba(255,255,255,.72)}
+.dest-tag{position:absolute;top:12px;right:12px;background:rgba(242,140,40,.93);color:var(--white);font-size:.68rem;font-weight:700;padding:.26rem .72rem;border-radius:50px;letter-spacing:.06em}
+
+/* ── GALLERY ── */
+.gallery-section{background:#0e0e0e}
+.gallery-section .section-title{color:var(--white)}
+.gallery-section .section-sub{color:rgba(255,255,255,.55)}
+.gal-filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem}
+.gal-item{border-radius:12px;overflow:hidden;cursor:pointer;position:relative}
+.gal-item:nth-child(3n+1){grid-row:span 2}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.gal-item:hover img{transform:scale(1.06)}
+.gal-overlay{position:absolute;inset:0;background:rgba(15,61,43,.6);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;font-size:1.8rem}
+.gal-item:hover .gal-overlay{opacity:1}
+
+/* ── TESTIMONIALS ── */
+.testimonials-section{background:var(--sand)}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.5rem}
+.testi-card{background:var(--white);border-radius:var(--radius);padding:2rem;box-shadow:var(--shadow-sm);border:1px solid rgba(0,0,0,.05)}
+.testi-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.stars{color:#f59e0b;font-size:.95rem;margin-bottom:1rem;letter-spacing:.05em}
+.testi-card blockquote{font-size:.93rem;line-height:1.72;color:var(--charcoal);margin-bottom:1.4rem;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:.8rem}
+.testi-initial{width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--white);display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;flex-shrink:0;border:2px solid var(--orange)}
+.testi-name{font-weight:700;font-size:.9rem;color:var(--dark)}
+.testi-trip{font-size:.76rem;color:var(--orange);margin-top:.1rem}
+
+/* ── EVENTS ── */
+.events-section{background:var(--white)}
+.events-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.event-card{border-radius:var(--radius);overflow:hidden;position:relative;height:340px;cursor:pointer}
+.event-card img{width:100%;height:100%;object-fit:cover;transition:transform .55s}
+.event-card:hover img{transform:scale(1.07)}
+.event-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,41,26,.88) 0%,transparent 55%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem}
+.event-tag{display:inline-block;background:var(--orange);color:var(--white);font-size:.68rem;font-weight:700;padding:.26rem .72rem;border-radius:50px;letter-spacing:.06em;margin-bottom:.6rem;width:fit-content}
+.event-card h3{font-family:'Space Grotesk',sans-serif;font-size:1.1rem;font-weight:700;color:var(--white);margin-bottom:.3rem}
+.event-card p{font-size:.8rem;color:rgba(255,255,255,.72);line-height:1.5}
+
+/* ── CTA ── */
+.cta-section{position:relative;padding:9rem 0;text-align:center;background:linear-gradient(to right,rgba(11,41,26,.9),rgba(11,41,26,.72)),url('https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=1800&q=85&fit=crop') center/cover}
+.cta-section h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(2.1rem,5vw,3.8rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:1rem}
+.cta-section h2 em{color:var(--orange);font-style:normal}
+.cta-section p{font-size:1.1rem;color:rgba(255,255,255,.78);max-width:500px;margin:0 auto 2.6rem;line-height:1.65}
+
+/* ── BLOG ── */
+.blog-section{background:var(--sand)}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem}
+.blog-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);background:var(--white);border:1px solid rgba(0,0,0,.06);cursor:pointer}
+.blog-card:hover{transform:translateY(-5px);box-shadow:0 22px 52px rgba(0,0,0,.12)}
+.blog-card:hover .blog-img img{transform:scale(1.06)}
+.blog-img{height:200px;overflow:hidden}
+.blog-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.blog-body{padding:1.4rem}
+.blog-cat{font-size:.7rem;font-weight:700;color:var(--orange);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.55rem}
+.blog-body h3{font-family:'Space Grotesk',sans-serif;font-size:1.02rem;font-weight:700;color:var(--dark);margin-bottom:.5rem;line-height:1.4}
+.blog-body p{font-size:.86rem;color:var(--muted);line-height:1.65;margin-bottom:1rem}
+.blog-meta{font-size:.75rem;color:var(--muted);display:flex;gap:1rem}
+
+/* ── NEWSLETTER ── */
+.newsletter{background:var(--orange);padding:4rem 0}
+.nw-inner{display:flex;align-items:center;gap:3rem;flex-wrap:wrap}
+.nw-text{flex:1;min-width:260px}
+.nw-text h2{font-family:'Space Grotesk',sans-serif;font-size:1.75rem;font-weight:700;color:var(--white)}
+.nw-text p{color:rgba(255,255,255,.84);margin-top:.4rem;font-size:.93rem}
+.nw-form{flex:1;min-width:280px;display:flex;gap:.7rem}
+.nw-form input{flex:1;padding:.85rem 1.25rem;border-radius:50px;border:none;font-size:.9rem;outline:none;font-family:inherit}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:5rem;align-items:start}
+.contact-head h2{font-family:'Space Grotesk',sans-serif;font-size:2.1rem;font-weight:700;margin-bottom:.8rem}
+.contact-head p{color:var(--muted);line-height:1.7;margin-bottom:2.2rem;font-size:.95rem}
+.c-item{display:flex;gap:1rem;align-items:flex-start;margin-bottom:1.5rem}
+.c-icon{width:46px;height:46px;border-radius:13px;background:var(--forest);color:var(--white);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.c-item h4{font-weight:700;font-size:.88rem;margin-bottom:.2rem}
+.c-item a,.c-item p{color:var(--muted);font-size:.86rem;text-decoration:none}
+.c-item a:hover{color:var(--orange)}
+.social-row{display:flex;gap:.7rem;margin-top:2rem;flex-wrap:wrap}
+.soc-pill{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:50px;font-size:.8rem;font-weight:700;text-decoration:none;transition:all .2s;border:1.5px solid}
+.soc-ig{color:#E1306C;border-color:#E1306C}
+.soc-ig:hover{background:#E1306C;color:var(--white)}
+.soc-fb{color:#1877F2;border-color:#1877F2}
+.soc-fb:hover{background:#1877F2;color:var(--white)}
+.contact-form-box{background:var(--sand);border-radius:var(--radius);padding:2.5rem;box-shadow:0 4px 30px rgba(0,0,0,.07)}
+.contact-form-box h3{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;margin-bottom:1.5rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{margin-bottom:1rem}
+.fg label{display:block;font-size:.83rem;font-weight:600;margin-bottom:.4rem;color:var(--dark)}
+.fg input,.fg select,.fg textarea{width:100%;padding:.75rem 1rem;border-radius:var(--radius-sm);border:1.5px solid #dde3ee;font-size:.88rem;outline:none;transition:border-color .2s;font-family:inherit;background:var(--white)}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--forest)}
+.fg textarea{resize:vertical;min-height:110px}
+
+/* ── FOOTER ── */
+footer{background:#081a0e;padding:5rem 0 2rem;color:rgba(255,255,255,.72)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:3rem}
+.footer-logo-txt{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;font-weight:700;color:var(--white);display:block;margin-bottom:1rem}
+.footer-logo-txt em{color:var(--orange);font-style:normal}
+.footer-brand p{font-size:.86rem;line-height:1.72;margin-bottom:1.5rem}
+.footer-contact p{font-size:.83rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.5rem}
+.footer-contact a{color:rgba(255,255,255,.72);text-decoration:none;transition:color .2s}
+.footer-contact a:hover{color:var(--orange)}
+.soc-links{display:flex;gap:.65rem;margin-top:1.2rem}
+.soc-link{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:var(--white);text-decoration:none;font-size:.95rem;transition:all .2s}
+.soc-link:hover{background:var(--orange);border-color:var(--orange)}
+.footer-col h4{font-family:'Space Grotesk',sans-serif;font-size:.98rem;font-weight:700;color:var(--white);margin-bottom:1.2rem}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:.58rem}
+.footer-links a{color:rgba(255,255,255,.62);text-decoration:none;font-size:.85rem;transition:color .2s}
+.footer-links a:hover{color:var(--orange)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:2rem;display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:rgba(255,255,255,.38);gap:1rem;flex-wrap:wrap}
+.footer-bottom a{color:var(--orange);text-decoration:none}
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float{position:fixed;bottom:2rem;right:1.5rem;z-index:999;width:60px;height:60px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 32px rgba(37,211,102,.45);text-decoration:none;color:var(--white);font-size:1.65rem;transition:all .3s;animation:waPulse 3s ease infinite}
+.wa-float:hover{transform:scale(1.12);box-shadow:0 12px 44px rgba(37,211,102,.6)}
+@keyframes waPulse{0%,100%{box-shadow:0 6px 32px rgba(37,211,102,.45)}50%{box-shadow:0 6px 32px rgba(37,211,102,.7),0 0 0 12px rgba(37,211,102,.1)}}
+
+/* ── REVEAL ANIMATIONS ── */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .65s ease,transform .65s ease}
+.reveal.visible{opacity:1;transform:none}
+.d1{transition-delay:.1s}
+.d2{transition-delay:.2s}
+.d3{transition-delay:.3s}
+.d4{transition-delay:.4s}
+
+/* ── RESPONSIVE ── */
+@media (max-width:900px){
+  .about-grid{grid-template-columns:1fr}
+  .about-visual{height:370px;margin-bottom:1rem}
+  .contact-grid{grid-template-columns:1fr;gap:2.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:2rem}
+}
+@media (max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .mobile-menu{display:flex}
+  section{padding:4rem 0}
+  .hero-stats{flex-wrap:wrap}
+  .stat-item{min-width:130px}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-item:nth-child(3n+1){grid-row:span 1}
+  .nw-inner{flex-direction:column;gap:1.5rem}
+  .nw-form{flex-direction:column}
+  .nw-form input,.btn-white{border-radius:var(--radius-sm);width:100%}
+  .form-row{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .about-visual{height:320px}
+  .social-row{flex-wrap:wrap}
+}
+
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar" class="site-nav">
+  <a href="#home" class="nav-logo">Twenze<em>tu</em></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#adventures">Adventures</a></li>
+    <li><a href="#upcoming">Upcoming Trips</a></li>
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20an%20adventure." target="_blank" class="nav-wa">💬 +254 748 400 871</a></li>
+  </ul>
+  <button class="hamburger" id="menuBtn" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="overlay" id="overlay"></div>
+<nav class="mobile-menu" id="mobileMenu">
+  <button class="close-menu" id="closeMenu" aria-label="Close menu">✕</button>
+  <a href="#about" class="mobile-link">About Us</a>
+  <a href="#adventures" class="mobile-link">Adventures</a>
+  <a href="#upcoming" class="mobile-link">Upcoming Trips</a>
+  <a href="#destinations" class="mobile-link">Destinations</a>
+  <a href="#events" class="mobile-link">Events & Team Building</a>
+  <a href="#gallery" class="mobile-link">Gallery</a>
+  <a href="#blog" class="mobile-link">Blog</a>
+  <a href="#testimonials" class="mobile-link">Testimonials</a>
+  <a href="#contact" class="mobile-link">Contact</a>
+  <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20enquire%20about%20a%20trip." target="_blank" class="mob-wa-btn">💬 Chat on WhatsApp</a>
+  <div class="mob-contact-info">
+    <p>Call / WhatsApp</p>
+    <a href="tel:+254748400871">+254 748 400 871</a>
+    <p style="margin-top:0.6rem;">Email</p>
+    <a href="mailto:info@twenzetu.co.ke">info@twenzetu.co.ke</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<!-- Background: Maasai Mara savanna aerial at golden hour -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">🌍 Kenya's Adventure Community</div>
+    <h1>Travel Together.<br><em>Explore Further.</em></h1>
+    <p>Join hundreds of explorers discovering Kenya and beyond — through epic hikes, road trips, safaris, camping escapes, and curated group adventures.</p>
+    <div class="hero-btns">
+      <a href="#adventures" class="btn btn-primary">🧭 Explore Adventures</a>
+      <a href="#upcoming" class="btn btn-outline">📅 Upcoming Trips</a>
+      <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20an%20adventure." target="_blank" class="btn btn-green">💬 WhatsApp Us</a>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Scroll</span><div class="scroll-arr"></div></div>
+  <div class="hero-stats">
+    <div class="stat-item"><div class="stat-num" data-target="2400">0</div><div class="stat-label">Happy Travelers</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="180">0</div><div class="stat-label">Adventures Completed</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="45">0</div><div class="stat-label">Destinations</div></div>
+    <div class="stat-item"><div class="stat-num" data-target="3800">0</div><div class="stat-label">Community Members</div></div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-icon">✅</span> Verified & Licensed</div>
+      <div class="trust-item"><span class="trust-icon">🛡️</span> Safety First</div>
+      <div class="trust-item"><span class="trust-icon">💰</span> Best Price Guarantee</div>
+      <div class="trust-item"><span class="trust-icon">📞</span> 24/7 Support</div>
+      <div class="trust-item"><span class="trust-icon">⭐</span> 4.9/5 Rated</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <!-- Hell's Gate gorge — dramatic volcanic landscape, no faces -->
+        <img class="about-main"
+          src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900&q=85&fit=crop"
+          alt="Hell's Gate volcanic landscape Kenya" loading="lazy" width="900" height="774" />
+        <!-- Lake Naivasha aerial — pink flamingos, no faces -->
+        <img class="about-accent"
+          src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=600&q=85&fit=crop"
+          alt="Lake Naivasha Kenya from above" loading="lazy" width="600" height="600" />
+        <div class="about-badge">
+          <strong>5+</strong>
+          <span>Years of<br>Adventures</span>
+        </div>
+      </div>
+      <div class="reveal d2">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">More Than a Travel Company — We're a Movement</h2>
+        <p class="section-sub"><em>Twenzetu</em> — Swahili for <em>"Let's go together"</em> — was born from a simple belief: adventures are always better shared. We unite like-minded explorers through carefully crafted experiences across Kenya and beyond.</p>
+        <ul class="values-list">
+          <li><span class="chk">✓</span> Certified, experienced tour guides on every adventure</li>
+          <li><span class="chk">✓</span> Safety-first approach with full emergency protocols</li>
+          <li><span class="chk">✓</span> Transparent, all-inclusive pricing — no hidden fees</li>
+          <li><span class="chk">✓</span> Small, intimate groups for a personal experience</li>
+          <li><span class="chk">✓</span> Sustainable, community-conscious travel practices</li>
+        </ul>
+        <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="#adventures" class="btn btn-primary">View Adventures</a>
+          <a href="https://wa.me/254748400871?text=Hi!%20I%20want%20to%20know%20more%20about%20Twenzetu." target="_blank" class="btn btn-green">💬 Chat With Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED ADVENTURES -->
+<section class="adventures-section" id="adventures">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Featured Adventures</div>
+      <h2 class="section-title">Curated Kenyan Experiences</h2>
+      <p class="section-sub">From volcanic crater summits to white-sand beaches — every Twenzetu adventure is thoughtfully planned and expertly guided.</p>
+    </div>
+    <div class="adv-grid">
+
+      <!-- Mt. Longonot — volcanic crater aerial -->
+      <div class="adv-card reveal">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=700&q=85&fit=crop"
+            alt="Mt. Longonot volcanic crater, Naivasha Kenya" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">🔥 Most Popular</span>
+          <span class="diff-badge diff-mod">Moderate</span>
+        </div>
+        <div class="adv-body">
+          <h3>Mt. Longonot Crater Hike</h3>
+          <div class="adv-meta">
+            <span>📍 Naivasha</span><span>⏱ 1 Day</span><span>⭐ 4.9 (124)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-orange" style="width:75%"></div></div>
+          <div class="track-label light">9 slots remaining — filling fast!</div>
+          <div class="adv-foot">
+            <div class="price">KES 3,500<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20the%20Mt%20Longonot%20Hike." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Elephant Hill — Ngong Hills rolling savanna -->
+      <div class="adv-card reveal d1">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1489392191049-fc10c97e64b6?w=700&q=85&fit=crop"
+            alt="Elephant Hill Ngong Kenya rolling hills" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">🏔 Scenic</span>
+          <span class="diff-badge diff-hard">Challenging</span>
+        </div>
+        <div class="adv-body">
+          <h3>Elephant Hill Challenge</h3>
+          <div class="adv-meta">
+            <span>📍 Ngong Hills</span><span>⏱ 1 Day</span><span>⭐ 4.8 (76)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-red" style="width:88%"></div></div>
+          <div class="track-label light">Only 6 spots left!</div>
+          <div class="adv-foot">
+            <div class="price">KES 2,800<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20the%20Elephant%20Hill%20hike." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Diani Beach — white sand aerial coast no faces -->
+      <div class="adv-card reveal d2">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=700&q=85&fit=crop"
+            alt="Diani Beach Kenya white sand turquoise ocean" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">🏖 Beach</span>
+          <span class="diff-badge diff-easy">Easy</span>
+        </div>
+        <div class="adv-body">
+          <h3>Diani Beach Getaway</h3>
+          <div class="adv-meta">
+            <span>📍 Kwale Coast</span><span>⏱ 3 Days</span><span>⭐ 4.8 (98)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-orange" style="width:60%"></div></div>
+          <div class="track-label light">16 slots remaining</div>
+          <div class="adv-foot">
+            <div class="price">KES 18,500<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20the%20Diani%20Beach%20Getaway." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Maasai Mara — savanna wildebeest migration landscape -->
+      <div class="adv-card reveal">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=700&q=85&fit=crop"
+            alt="Maasai Mara savanna Kenya aerial" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">🦁 Safari</span>
+          <span class="diff-badge diff-easy">Easy</span>
+        </div>
+        <div class="adv-body">
+          <h3>Maasai Mara Safari Experience</h3>
+          <div class="adv-meta">
+            <span>📍 Narok</span><span>⏱ 3 Days</span><span>⭐ 5.0 (211)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-red" style="width:92%"></div></div>
+          <div class="track-label light">Only 4 slots left!</div>
+          <div class="adv-foot">
+            <div class="price">KES 32,000<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20the%20Maasai%20Mara%20Safari." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mt. Kenya — snow-capped peak dramatic landscape -->
+      <div class="adv-card reveal d1">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=700&q=85&fit=crop"
+            alt="Mt Kenya snow peak Africa alpine landscape" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">🏔 Expedition</span>
+          <span class="diff-badge diff-hard">Challenging</span>
+        </div>
+        <div class="adv-body">
+          <h3>Mt. Kenya Expedition</h3>
+          <div class="adv-meta">
+            <span>📍 Nanyuki</span><span>⏱ 5 Days</span><span>⭐ 4.9 (67)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-green" style="width:45%"></div></div>
+          <div class="track-label light">13 slots remaining</div>
+          <div class="adv-foot">
+            <div class="price">KES 45,000<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20the%20Mt%20Kenya%20Expedition." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hell's Gate Camping — volcanic gorge camping landscape -->
+      <div class="adv-card reveal d2">
+        <div class="adv-img">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=700&q=85&fit=crop"
+            alt="Hell's Gate gorge camping Kenya landscape" loading="lazy" width="700" height="230" />
+          <span class="adv-badge">⛺ Camping</span>
+          <span class="diff-badge diff-easy">Easy</span>
+        </div>
+        <div class="adv-body">
+          <h3>Hell's Gate Camping Weekend</h3>
+          <div class="adv-meta">
+            <span>📍 Naivasha</span><span>⏱ 2 Days</span><span>⭐ 4.8 (89)</span>
+          </div>
+          <div class="track track-light"><div class="fill fill-orange" style="width:68%"></div></div>
+          <div class="track-label light">10 slots remaining</div>
+          <div class="adv-foot">
+            <div class="price">KES 7,500<span>/person</span></div>
+            <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20book%20Hell's%20Gate%20Camping." target="_blank" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align:center; margin-top:3rem;">
+      <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20Please%20send%20me%20the%20full%20list%20of%20adventures." target="_blank" class="btn btn-primary">View All Adventures →</a>
+    </div>
+  </div>
+</section>
+
+<!-- UPCOMING TRIPS -->
+<section class="upcoming-section" id="upcoming">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label" style="color:var(--orange);">Don't Miss Out</div>
+      <h2 class="section-title">Upcoming Trips</h2>
+      <p class="section-sub">Spots fill up fast. Secure your place before these adventures sell out.</p>
+    </div>
+    <div class="trips-grid" id="tripsGrid">
+      <!-- Trip cards are rendered dynamically by renderTrips() from the `trips` data array in the embedded script -->
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20Please%20send%20me%20the%20full%20upcoming%20trips%20schedule." target="_blank" class="btn btn-outline" style="display:inline-flex;">📅 See All Upcoming Trips</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHY TWENZETU -->
+<section class="why-section">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title">The Twenzetu Difference</h2>
+      <p class="section-sub">Every detail of your adventure is planned so you can focus on what matters — creating memories that last a lifetime.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-icon">💰</div><h3>Affordable Packages</h3><p>Premium experiences at prices everyone can access. Adventure shouldn't be a luxury reserved for the few.</p></div>
+      <div class="why-card reveal d1"><div class="why-icon">🛡️</div><h3>Safety First</h3><p>Certified guides, proper gear, emergency protocols, and fully insured adventures on every single trip.</p></div>
+      <div class="why-card reveal d2"><div class="why-icon">🧭</div><h3>Expert Local Guides</h3><p>Our guides know every trail, viewpoint, and story. They don't just lead — they bring destinations to life.</p></div>
+      <div class="why-card reveal d3"><div class="why-icon">👥</div><h3>Amazing Community</h3><p>Strangers become lifelong friends on Twenzetu adventures. The community is part of the magic.</p></div>
+      <div class="why-card reveal"><div class="why-icon">📸</div><h3>Trip Photography</h3><p>Dedicated photographers on select adventures capture your best moments. Memories included.</p></div>
+      <div class="why-card reveal d1"><div class="why-icon">🔄</div><h3>Flexible Booking</h3><p>Plans change. Reschedule your trip up to 7 days before departure with no extra charges.</p></div>
+      <div class="why-card reveal d2"><div class="why-icon">🌿</div><h3>Sustainable Travel</h3><p>We partner with local communities and practice Leave No Trace principles on every expedition.</p></div>
+      <div class="why-card reveal d3"><div class="why-icon">📞</div><h3>24/7 WhatsApp Support</h3><p>From booking to your safe return home — our team is always a message away at +254 748 400 871.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS -->
+<section class="destinations-section" id="destinations">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Explore More</div>
+      <h2 class="section-title">Destinations We Explore</h2>
+      <p class="section-sub">From Kenya's iconic landscapes to East African gems and international escapes.</p>
+    </div>
+    <div class="dest-tabs">
+      <button class="pill-toggle active" data-filter="all">All</button>
+      <button class="pill-toggle" data-filter="kenya">Kenya 🇰🇪</button>
+      <button class="pill-toggle" data-filter="east-africa">East Africa</button>
+      <button class="pill-toggle" data-filter="international">International ✈️</button>
+    </div>
+    <div class="dest-grid" id="destGrid">
+
+      <!-- Maasai Mara — open savanna landscape aerial -->
+      <div class="dest-card reveal" data-category="kenya">
+        <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=700&q=85&fit=crop"
+          alt="Maasai Mara savanna Kenya" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Kenya</span>
+        <div class="dest-over"><h3>Maasai Mara</h3><p>Big Five Safari · Migration · Savanna</p></div>
+      </div>
+
+      <!-- Amboseli — Kilimanjaro reflection landscape -->
+      <div class="dest-card reveal d1" data-category="kenya">
+        <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=700&q=85&fit=crop"
+          alt="Amboseli Kilimanjaro Kenya landscape" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Kenya</span>
+        <div class="dest-over"><h3>Amboseli</h3><p>Kilimanjaro Views · Elephants · Plains</p></div>
+      </div>
+
+      <!-- Diani Coast — aerial ocean white sand -->
+      <div class="dest-card reveal d2" data-category="kenya">
+        <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=700&q=85&fit=crop"
+          alt="Diani beach Kenya coast aerial" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Kenya</span>
+        <div class="dest-over"><h3>Diani Beach</h3><p>White Sand · Indian Ocean · Water Sports</p></div>
+      </div>
+
+      <!-- Mt. Kenya — snow peaks alpine -->
+      <div class="dest-card reveal" data-category="kenya">
+        <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=700&q=85&fit=crop"
+          alt="Mount Kenya snow peaks alpine" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Kenya</span>
+        <div class="dest-over"><h3>Mount Kenya</h3><p>Trekking · Glaciers · Alpine Lakes</p></div>
+      </div>
+
+      <!-- Hell's Gate — dramatic gorge rock formations -->
+      <div class="dest-card reveal d1" data-category="kenya">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=700&q=85&fit=crop"
+          alt="Hell's Gate gorge Kenya rock formations" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Kenya</span>
+        <div class="dest-over"><h3>Hell's Gate</h3><p>Gorge Walk · Cycling · Hot Springs</p></div>
+      </div>
+
+      <!-- Zanzibar — spice island beach turquoise -->
+      <div class="dest-card reveal d2" data-category="east-africa">
+        <img src="https://images.unsplash.com/photo-1586861256632-55b9a1c0c7f4?w=700&q=85&fit=crop"
+          alt="Zanzibar island Tanzania beach aerial" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Tanzania</span>
+        <div class="dest-over"><h3>Zanzibar</h3><p>Spice Island · Turquoise Lagoons · Culture</p></div>
+      </div>
+
+      <!-- Arusha / Kilimanjaro aerial — Tanzania -->
+      <div class="dest-card reveal" data-category="east-africa">
+        <img src="https://images.unsplash.com/photo-1440778303588-435521a205bc?w=700&q=85&fit=crop"
+          alt="Kilimanjaro Arusha Tanzania landscape" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">Tanzania</span>
+        <div class="dest-over"><h3>Arusha & Kilimanjaro</h3><p>Safari Gateway · Trekking · Culture</p></div>
+      </div>
+
+      <!-- Dubai skyline / desert at night -->
+      <div class="dest-card reveal d1" data-category="international">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=700&q=85&fit=crop"
+          alt="Dubai skyline and desert aerial" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">International</span>
+        <div class="dest-over"><h3>Dubai, UAE</h3><p>Desert Safari · Architecture · Luxury</p></div>
+      </div>
+
+      <!-- Egypt — Pyramids of Giza landscape -->
+      <div class="dest-card reveal d2" data-category="international">
+        <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?w=700&q=85&fit=crop"
+          alt="Pyramids of Giza Egypt desert landscape" loading="lazy" width="700" height="290" />
+        <span class="dest-tag">International</span>
+        <div class="dest-over"><h3>Egypt</h3><p>Pyramids · Nile Cruise · Ancient History</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS & TEAM BUILDING -->
+<section class="events-section" id="events">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-label">Beyond Travel</div>
+      <h2 class="section-title">Events & Team Building</h2>
+      <p class="section-sub">From corporate retreats to unforgettable social events — we design experiences that bring people together.</p>
+    </div>
+    <div class="events-grid">
+      <!-- Aberdare forest retreat — misty forest no faces -->
+      <div class="event-card reveal">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700&q=85&fit=crop"
+          alt="Aberdare forest retreat Kenya misty" loading="lazy" width="700" height="340" />
+        <div class="event-overlay">
+          <span class="event-tag">Corporate</span>
+          <h3>Corporate Retreats</h3>
+          <p>Forest lodges, team challenges, and strategic off-sites in Kenya's most inspiring environments.</p>
+        </div>
+      </div>
+
+      <!-- Team building outdoor landscape -->
+      <div class="event-card reveal d1">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700&q=85&fit=crop"
+          alt="Mountain team building outdoor Kenya" loading="lazy" width="700" height="340" />
+        <div class="event-overlay">
+          <span class="event-tag">Team Building</span>
+          <h3>Team Building Adventures</h3>
+          <p>Hiking, problem-solving, camping, and outdoor challenges that forge genuine team connections.</p>
+        </div>
+      </div>
+
+      <!-- Naivasha lake sunset landscape -->
+      <div class="event-card reveal d2">
+        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=700&q=85&fit=crop"
+          alt="Lake Naivasha Kenya sunset landscape" loading="lazy" width="700" height="340" />
+        <div class="event-overlay">
+          <span class="event-tag">Social Events</span>
+          <h3>Wellness Retreats & Getaways</h3>
+          <p>Sunrise hikes, lakeside yoga, and mindful escapes in Kenya's most serene destinations.</p>
+        </div>
+      </div>
+
+      <!-- Karura forest cycling trail -->
+      <div class="event-card reveal d3">
+        <img src="https://images.unsplash.com/photo-1476611338391-6f395a0dd82e?w=700&q=85&fit=crop"
+          alt="Karura cycling trail Nairobi forest" loading="lazy" width="700" height="340" />
+        <div class="event-overlay">
+          <span class="event-tag">Active</span>
+          <h3>Karura Cycling & Brunch</h3>
+          <p>Scenic forest cycling routes through Nairobi's greenest sanctuary, followed by a community brunch.</p>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:3rem;">
+      <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20organise%20a%20corporate%20event%20or%20team%20build." target="_blank" class="btn btn-primary">💬 Plan Your Corporate Event</a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-label" style="color:var(--orange);">Travel Moments</div>
+      <h2 class="section-title">Destinations Through Our Lens</h2>
+      <p class="section-sub">Cinematic landscapes, dramatic trails, and unforgettable scenery from every corner of Kenya and beyond.</p>
+    </div>
+    <div class="gal-filters reveal">
+      <button class="pill-toggle dark active">All</button>
+      <button class="pill-toggle dark">Hiking</button>
+      <button class="pill-toggle dark">Camping</button>
+      <button class="pill-toggle dark">Safari</button>
+      <button class="pill-toggle dark">Beach</button>
+      <button class="pill-toggle dark">Cycling</button>
+    </div>
+    <div class="gal-grid reveal">
+      <!-- Maasai Mara savanna aerial tall -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&q=85&fit=crop"
+          alt="Maasai Mara savanna Kenya" loading="lazy" width="600" height="600" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+      <!-- Mt. Longonot crater rim -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=500&q=85&fit=crop"
+          alt="Mt Longonot volcanic crater Kenya" loading="lazy" width="500" height="300" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+      <!-- Diani beach aerial -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=500&q=85&fit=crop"
+          alt="Diani Beach Kenya coast" loading="lazy" width="500" height="300" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+      <!-- Hell's Gate gorge tall -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&q=85&fit=crop"
+          alt="Hell's Gate gorge Kenya" loading="lazy" width="600" height="600" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+      <!-- Aberdare misty forest -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=500&q=85&fit=crop"
+          alt="Aberdare forest Kenya misty" loading="lazy" width="500" height="300" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+      <!-- Amboseli Kilimanjaro landscape -->
+      <div class="gal-item">
+        <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=500&q=85&fit=crop"
+          alt="Amboseli Kilimanjaro Kenya" loading="lazy" width="500" height="300" />
+        <div class="gal-overlay">🔍</div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://instagram.com/twenzetu__events" target="_blank" class="btn btn-outline" style="display:inline-flex;">📸 Follow @twenzetu__events</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section" id="testimonials">
+  <div class="container">
+    <div class="section-header center reveal">
+      <div class="section-label">Real Stories</div>
+      <h2 class="section-title">What Our Travelers Say</h2>
+      <p class="section-sub">Over 2,400 happy adventurers and counting. Here's what the Twenzetu community has to say.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"The Mt. Longonot hike was one of the best experiences of my life. The guides were incredible, the group energy was amazing, and the views from the crater rim are unlike anything I've ever seen. Already booked the Maasai Mara trip!"</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">FM</div>
+          <div>
+            <div class="testi-name">Faith Mwangi</div>
+            <div class="testi-trip">Mt. Longonot Crater Hike</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d1">
+        <div class="stars">★★★★★</div>
+        <blockquote>"I was nervous travelling solo but by day two of the Maasai Mara safari I had made friends I'll keep for life. The Big Five in one game drive! Twenzetu's organisation was flawless from pickup to drop-off. Can't recommend enough."</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">JO</div>
+          <div>
+            <div class="testi-name">James Odhiambo</div>
+            <div class="testi-trip">Maasai Mara Safari</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d2">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Organised a corporate team-building retreat with Twenzetu for 45 colleagues. Zero stress, flawless logistics, and genuinely engaging activities. Our team came back energised and united. We've already booked our next one."</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">DK</div>
+          <div>
+            <div class="testi-name">Diana Kamau</div>
+            <div class="testi-trip">Corporate Team Building</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="stars">★★★★★</div>
+        <blockquote>"The Diani Beach trip was absolutely magical. Three days of pure relaxation and adventure. The accommodation, transport, and activities were all perfectly arranged. Twenzetu made sure we only had to think about enjoying ourselves."</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">AN</div>
+          <div>
+            <div class="testi-name">Amina Njoroge</div>
+            <div class="testi-trip">Diani Beach Getaway</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d1">
+        <div class="stars">★★★★★</div>
+        <blockquote>"Hell's Gate camping weekend exceeded every expectation. Cycling through the gorge, cooking under the stars, waking up to birdsong. This is what living is about. The Twenzetu team is professional, fun, and genuinely passionate."</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">BM</div>
+          <div>
+            <div class="testi-name">Brian Mutua</div>
+            <div class="testi-trip">Hell's Gate Camping</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal d2">
+        <div class="stars">★★★★★</div>
+        <blockquote>"As a university student on a budget, I wasn't sure I could afford quality travel. Twenzetu proved me wrong completely. The Mt. Suswa overnight was worth every shilling — incredible views, great company, and an unforgettable experience."</blockquote>
+        <div class="testi-author">
+          <div class="testi-initial">GW</div>
+          <div>
+            <div class="testi-name">Grace Wanjiku</div>
+            <div class="testi-trip">Mt. Suswa Overnight</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="blog-section" id="blog">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-label">Travel Stories</div>
+      <h2 class="section-title">Inspiration & Guides</h2>
+      <p class="section-sub">Destination guides, hiking tips, packing lists, and adventure stories from the Twenzetu community.</p>
+    </div>
+    <div class="blog-grid">
+      <!-- Mt. Longonot landscape guide -->
+      <div class="blog-card reveal">
+        <div class="blog-img">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=700&q=80&fit=crop"
+            alt="Mt Longonot Naivasha landscape Kenya" loading="lazy" width="700" height="200" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Hiking Guide</div>
+          <h3>The Ultimate Mt. Longonot Crater Hike Guide for 2025</h3>
+          <p>Distance, difficulty, best time to go, what to pack, and insider tips from our guides on Kenya's most iconic volcanic hike.</p>
+          <div class="blog-meta"><span>📅 June 10, 2025</span><span>⏱ 5 min read</span></div>
+        </div>
+      </div>
+      <!-- Kenya coast comparison -->
+      <div class="blog-card reveal d1">
+        <div class="blog-img">
+          <img src="https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=700&q=80&fit=crop"
+            alt="Diani Beach coast Kenya aerial" loading="lazy" width="700" height="200" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Destination Guide</div>
+          <h3>Diani vs Watamu: Which Kenya Coast Should You Visit First?</h3>
+          <p>A detailed breakdown of Kenya's two most beloved coastal destinations — activities, vibes, costs, and the best time to visit each.</p>
+          <div class="blog-meta"><span>📅 May 28, 2025</span><span>⏱ 7 min read</span></div>
+        </div>
+      </div>
+      <!-- Camping essentials Kenya -->
+      <div class="blog-card reveal d2">
+        <div class="blog-img">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=700&q=80&fit=crop"
+            alt="Kenya national park forest camping landscape" loading="lazy" width="700" height="200" />
+        </div>
+        <div class="blog-body">
+          <div class="blog-cat">Tips & Tricks</div>
+          <h3>First-Time Camper? Your Complete Kenya Camping Packing List</h3>
+          <p>Everything you need for a comfortable, safe, and memorable first camping experience in Kenya's national parks and reserves.</p>
+          <div class="blog-meta"><span>📅 May 15, 2025</span><span>⏱ 6 min read</span></div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="https://instagram.com/twenzetu__events" target="_blank" class="btn btn-primary" style="background:var(--forest);">Read More on Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="reveal">
+      <h2>The Next Story You'll Tell<br><em>Starts Here.</em></h2>
+      <p>Join thousands of explorers who've discovered the magic of travelling together with Twenzetu — Kenya's premier adventure community.</p>
+      <div class="hero-btns" style="justify-content:center;">
+        <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'm%20ready%20to%20book%20my%20next%20adventure." target="_blank" class="btn btn-primary">🏔 Book Your Adventure</a>
+        <a href="#contact" class="btn btn-outline">📬 Send an Inquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter">
+  <div class="container">
+    <div class="nw-inner">
+      <div class="nw-text">
+        <h2>Stay in the Loop 🌍</h2>
+        <p>New adventures, exclusive early-bird deals, and travel inspiration — straight to your inbox.</p>
+      </div>
+      <form class="nw-form">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn btn-white">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="contact-head">
+          <div class="section-label">Let's Talk</div>
+          <h2>Ready to Plan Your Adventure?</h2>
+          <p>Whether you have a question, want to customise a trip, or are ready to book — we're here. Our team responds within 2 hours on WhatsApp.</p>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">📞</div>
+          <div>
+            <h4>Phone & WhatsApp</h4>
+            <a href="tel:+254748400871">+254 748 400 871</a>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:info@twenzetu.co.ke">info@twenzetu.co.ke</a>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">📍</div>
+          <div>
+            <h4>Base</h4>
+            <p>Nairobi, Kenya — trips depart from multiple city meetup points</p>
+          </div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">⏰</div>
+          <div>
+            <h4>Response Times</h4>
+            <p>WhatsApp: within 2 hours · Email: within 24 hours</p>
+          </div>
+        </div>
+        <a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I'd%20like%20to%20enquire%20about%20booking%20a%20trip." target="_blank" class="btn btn-green" style="margin-top:1.5rem; display:inline-flex;">💬 Message on WhatsApp</a>
+        <div class="social-row">
+          <a href="https://instagram.com/twenzetu__events" target="_blank" class="soc-pill soc-ig">📸 @twenzetu__events</a>
+          <a href="https://facebook.com/twenzetuevents" target="_blank" class="soc-pill soc-fb">📘 twenzetuevents</a>
+        </div>
+      </div>
+
+      <div class="contact-form-box reveal d2">
+        <h3>Send an Inquiry</h3>
+        <div class="form-row">
+          <div class="fg"><label>First Name</label><input type="text" placeholder="e.g. Faith" /></div>
+          <div class="fg"><label>Last Name</label><input type="text" placeholder="e.g. Mwangi" /></div>
+        </div>
+        <div class="fg"><label>Email</label><input type="email" placeholder="you@example.com" /></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="tel" placeholder="+254 7xx xxx xxx" /></div>
+        <div class="fg">
+          <label>I'm Interested In</label>
+          <select>
+            <option>— Select a service —</option>
+            <option>Day Hike / Trail Adventure</option>
+            <option>Weekend Getaway</option>
+            <option>Beach Trip (Diani / Watamu)</option>
+            <option>Safari (Maasai Mara / Amboseli)</option>
+            <option>Camping Experience</option>
+            <option>Corporate Team Building</option>
+            <option>International Travel</option>
+            <option>Custom / Private Group Trip</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label>Group Size</label>
+          <select>
+            <option>Solo (just me)</option>
+            <option>2–4 people</option>
+            <option>5–10 people</option>
+            <option>10–20 people</option>
+            <option>20+ people (corporate / group)</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message</label><textarea placeholder="Tell us your dream destination, preferred dates, or any questions — we'll come back to you within 2 hours on WhatsApp!"></textarea></div>
+        <button class="btn-submit">Send Inquiry 🚀</button>
+        <p style="text-align:center; font-size:0.78rem; color:var(--muted); margin-top:0.8rem;">Or reach us directly: <a href="https://wa.me/254748400871" target="_blank" style="color:var(--forest); font-weight:600;">+254 748 400 871</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo-txt">Twenze<em>tu</em></span>
+        <p>Kenya's premier adventure community. We bring people together through unforgettable journeys — one shared experience at a time. Let's go together.</p>
+        <div class="footer-contact">
+          <p>📞 <a href="tel:+254748400871">+254 748 400 871</a></p>
+          <p>✉️ <a href="mailto:info@twenzetu.co.ke">info@twenzetu.co.ke</a></p>
+          <p>📍 Nairobi, Kenya 🇰🇪</p>
+        </div>
+        <div class="soc-links">
+          <a href="https://instagram.com/twenzetu__events" target="_blank" class="soc-link" aria-label="Instagram">📸</a>
+          <a href="https://facebook.com/twenzetuevents" target="_blank" class="soc-link" aria-label="Facebook">📘</a>
+          <a href="https://wa.me/254748400871" target="_blank" class="soc-link" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Adventures</h4>
+        <ul class="footer-links">
+          <li><a href="#adventures">Day Hikes</a></li>
+          <li><a href="#adventures">Camping Trips</a></li>
+          <li><a href="#adventures">Safari Packages</a></li>
+          <li><a href="#adventures">Beach Escapes</a></li>
+          <li><a href="#adventures">Cycling Tours</a></li>
+          <li><a href="#events">Team Building</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul class="footer-links">
+          <li><a href="#destinations">Maasai Mara</a></li>
+          <li><a href="#destinations">Diani Beach</a></li>
+          <li><a href="#destinations">Mt. Kenya</a></li>
+          <li><a href="#destinations">Zanzibar</a></li>
+          <li><a href="#destinations">Amboseli</a></li>
+          <li><a href="#destinations">Dubai</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About Twenzetu</a></li>
+          <li><a href="#blog">Travel Blog</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="https://instagram.com/twenzetu__events" target="_blank">Instagram</a></li>
+          <li><a href="https://facebook.com/twenzetuevents" target="_blank">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Twenzetu Events Tours & Travel. All rights reserved.</p>
+      <p>Nairobi, Kenya 🇰🇪 · <a href="mailto:info@twenzetu.co.ke">info@twenzetu.co.ke</a> · <a href="tel:+254748400871">+254 748 400 871</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/254748400871?text=Hi%20Twenzetu!%20I%27d%20like%20to%20book%20an%20adventure." target="_blank" class="wa-float" aria-label="Chat on WhatsApp — +254 748 400 871">
+  💬
+</a>
+
+<script>
+// Twenzetu Events — production script
+
+/* ═══════════════════════════════════════════════════════════════
+   UPCOMING TRIPS — DATA MODULE
+   Add a future trip by pushing a new object into this array.
+   `departure` must be an ISO datetime string (local time the trip
+   departs). Everything else (countdown, spots bar, "closing soon" /
+   "departed" state) is calculated automatically from it.
+   ═══════════════════════════════════════════════════════════════ */
+const trips = [
+  {
+    title: "Mt. Suswa Volcanic Experience",
+    departure: "2026-07-12T06:00:00",
+    location: "Narok County",
+    difficulty: "🏔 Moderate",
+    duration: "🎒 Overnight",
+    price: "KES 4,500",
+    totalSpots: 39,
+    remainingSpots: 7,
+    image: "https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=700&q=85&fit=crop",
+    waMessage: "Hi Twenzetu! I'd like to reserve a spot for Mt Suswa."
+  },
+  {
+    title: "Watamu Beach Weekend Escape",
+    departure: "2026-07-24T06:00:00",
+    location: "Kilifi Coast",
+    difficulty: "🏖 Easy",
+    duration: "🌊 3 Days",
+    price: "KES 16,000",
+    totalSpots: 40,
+    remainingSpots: 19,
+    image: "https://images.unsplash.com/photo-1590523277543-a94d2e4eb00b?w=700&q=85&fit=crop",
+    waMessage: "Hi Twenzetu! I'd like to book the Watamu Beach trip."
+  },
+  {
+    title: "Seven Ponds Trail Group Hike",
+    departure: "2026-08-09T06:00:00",
+    location: "Aberdare Foothills",
+    difficulty: "🥾 Moderate",
+    duration: "☀️ Day Trip",
+    price: "KES 2,200",
+    totalSpots: 50,
+    remainingSpots: 3,
+    image: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=700&q=85&fit=crop",
+    waMessage: "Hi Twenzetu! I'd like to book the Seven Ponds hike."
+  }
+];
+
+const DAY_MS = 86400000, HOUR_MS = 3600000, MIN_MS = 60000, URGENT_WINDOW_MS = 7 * DAY_MS;
+
+/** Builds the "Only X spots left — Y% full" label + fill color, matching original design language. */
+function getSpotsInfo(trip) {
+  const percent = Math.floor(((trip.totalSpots - trip.remainingSpots) / trip.totalSpots) * 100);
+  const fillClass = percent >= 90 ? 'fill-red' : percent >= 60 ? 'fill-orange' : 'fill-green';
+  const isNearFull = percent >= 90;
+  const isLow = trip.remainingSpots <= 10;
+  const fire = trip.remainingSpots <= 5 ? '🔥 ' : '';
+  const spotsPhrase = isLow ? `Only ${trip.remainingSpots} spot${trip.remainingSpots === 1 ? '' : 's'} left` : `${trip.remainingSpots} spots remaining`;
+  const suffix = isNearFull ? 'almost full!' : `${percent}% full`;
+  return { percent, fillClass, label: `${fire}${spotsPhrase} — ${suffix}` };
+}
+
+function formatTripDate(iso) {
+  return new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+/** Renders one trip's markup — identical structure/classes to the original static cards. */
+function renderTripCard(trip, index) {
+  const { percent, fillClass, label } = getSpotsInfo(trip);
+  const delayClass = index === 1 ? ' d1' : index === 2 ? ' d2' : index >= 3 ? ' d3' : '';
+  const waLink = `https://wa.me/254748400871?text=${encodeURIComponent(trip.waMessage)}`;
+  return `
+    <div class="trip-card reveal${delayClass}" data-departure="${trip.departure}">
+      <div class="trip-img"><img src="${trip.image}" alt="${trip.title}" loading="lazy" width="700" height="200" /></div>
+      <div class="trip-body">
+        <div class="trip-date-row">
+          <span class="trip-date">📅 ${formatTripDate(trip.departure)}</span>
+          <span class="trip-badge trip-badge-soon" hidden>Closing Soon</span>
+        </div>
+        <h3>${trip.title}</h3>
+        <div class="trip-info">
+          <span>📍 ${trip.location}</span>
+          <span>${trip.difficulty}</span>
+          <span>${trip.duration}</span>
+        </div>
+        <div class="countdown-wrap">
+          <div class="countdown">
+            <div class="cnt-box"><span class="cnt-n cd-d">--</span><span class="cnt-l">Days</span></div>
+            <div class="cnt-box"><span class="cnt-n cd-h">--</span><span class="cnt-l">Hrs</span></div>
+            <div class="cnt-box"><span class="cnt-n cd-m">--</span><span class="cnt-l">Mins</span></div>
+            <div class="cnt-box"><span class="cnt-n cd-s">--</span><span class="cnt-l">Secs</span></div>
+          </div>
+        </div>
+        <div class="spots-wrap">
+          <div class="track track-dark"><div class="fill ${fillClass}" style="width:${percent}%"></div></div>
+          <div class="track-label dark">${label}</div>
+        </div>
+        <div class="trip-status-line" hidden>🚫 Trip Departed — Booking Closed</div>
+        <div class="trip-foot">
+          <div class="trip-price">${trip.price}</div>
+          <a href="${waLink}" target="_blank" class="btn-book on-dark">Reserve Spot</a>
+        </div>
+      </div>
+    </div>`;
+}
+
+function renderTrips() {
+  const grid = document.getElementById('tripsGrid');
+  if (!grid) return;
+  grid.innerHTML = trips.map(renderTripCard).join('');
+}
+
+/** Ticks every trip card's countdown each second and flips card state (urgent / departed) as needed. */
+function updateTripCountdowns() {
+  const pad = (n) => String(n).padStart(2, '0');
+  document.querySelectorAll('.trip-card[data-departure]').forEach((card) => {
+    const remaining = new Date(card.dataset.departure) - new Date();
+    const countdownEl = card.querySelector('.countdown');
+    const countdownWrap = card.querySelector('.countdown-wrap');
+    const spotsWrap = card.querySelector('.spots-wrap');
+    const statusLine = card.querySelector('.trip-status-line');
+    const soonBadge = card.querySelector('.trip-badge-soon');
+    const reserveBtn = card.querySelector('.btn-book');
+
+    if (remaining <= 0) {
+      // Trip has departed — hide the countdown/spots bar, show status badge, disable booking.
+      if (!card.classList.contains('departed')) {
+        card.classList.add('departed');
+        countdownWrap.hidden = true;
+        spotsWrap.hidden = true;
+        soonBadge.hidden = true;
+        statusLine.hidden = false;
+        reserveBtn.classList.add('disabled');
+        reserveBtn.textContent = 'Booking Closed';
+        reserveBtn.removeAttribute('href');
+        reserveBtn.setAttribute('aria-disabled', 'true');
+      }
+      return;
+    }
+
+    const d = Math.floor(remaining / DAY_MS);
+    const h = Math.floor((remaining % DAY_MS) / HOUR_MS);
+    const m = Math.floor((remaining % HOUR_MS) / MIN_MS);
+    const s = Math.floor((remaining % MIN_MS) / 1000);
+    card.querySelector('.cd-d').textContent = pad(d);
+    card.querySelector('.cd-h').textContent = pad(h);
+    card.querySelector('.cd-m').textContent = pad(m);
+    card.querySelector('.cd-s').textContent = pad(s);
+
+    const isUrgent = remaining < URGENT_WINDOW_MS;
+    countdownEl.classList.toggle('urgent', isUrgent);
+    soonBadge.hidden = !isUrgent;
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* ── RENDER DYNAMIC TRIPS (must run before the reveal observer below) ── */
+  renderTrips();
+  updateTripCountdowns();
+  setInterval(updateTripCountdowns, 1000);
+
+  /* ── NAVBAR SCROLL STATE ── */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 55), { passive: true });
+
+  /* ── MOBILE MENU ── */
+  const mobileMenu = document.getElementById('mobileMenu');
+  const overlay = document.getElementById('overlay');
+  const toggleMobileMenu = (open) => {
+    mobileMenu.classList.toggle('open', open);
+    overlay.classList.toggle('show', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  document.getElementById('menuBtn').addEventListener('click', () => toggleMobileMenu(true));
+  document.getElementById('closeMenu').addEventListener('click', () => toggleMobileMenu(false));
+  overlay.addEventListener('click', () => toggleMobileMenu(false));
+  mobileMenu.addEventListener('click', (e) => { if (e.target.matches('.mobile-link')) toggleMobileMenu(false); });
+
+  /* ── SCROLL REVEAL ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+  /* ── ANIMATED STAT COUNTERS ── */
+  const animateCounter = (el, target) => {
+    const duration = 2200, start = Date.now();
+    const step = () => {
+      const progress = Math.min((Date.now() - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(eased * target).toLocaleString() + '+';
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    step();
+  };
+  const heroStats = document.querySelector('.hero-stats');
+  if (heroStats) {
+    let statsPlayed = false;
+    new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting && !statsPlayed) {
+        statsPlayed = true;
+        heroStats.querySelectorAll('.stat-num[data-target]').forEach((el) => animateCounter(el, parseInt(el.dataset.target, 10)));
+      }
+    }, { threshold: 0.4 }).observe(heroStats);
+  }
+
+  /* ── DESTINATION FILTER (event delegation) ── */
+  const destTabs = document.querySelector('.dest-tabs');
+  if (destTabs) {
+    destTabs.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill-toggle');
+      if (!btn) return;
+      destTabs.querySelectorAll('.pill-toggle').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.filter;
+      document.querySelectorAll('#destGrid .dest-card').forEach((card) => {
+        card.style.display = (cat === 'all' || card.dataset.category === cat) ? '' : 'none';
+      });
+    });
+  }
+
+  /* ── GALLERY FILTER TOGGLE (event delegation) ── */
+  const galFilters = document.querySelector('.gal-filters');
+  if (galFilters) {
+    galFilters.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill-toggle');
+      if (!btn) return;
+      galFilters.querySelectorAll('.pill-toggle').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  }
+
+  /* ── FORM SUCCESS FEEDBACK (shared helper) ── */
+  const flashSuccess = (btn, message, bg, resetDelay = 4000) => {
+    const original = btn.textContent;
+    const originalStyle = btn.getAttribute('style') || '';
+    btn.textContent = message;
+    btn.style.cssText += `background:${bg};color:#fff;`;
+    setTimeout(() => { btn.textContent = original; btn.setAttribute('style', originalStyle); }, resetDelay);
+  };
+
+  const newsletterForm = document.querySelector('.nw-form');
+  if (newsletterForm) {
+    newsletterForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      flashSuccess(newsletterForm.querySelector('button'), '✓ Subscribed!', '#0F3D2B', 3500);
+    });
+  }
+
+  const inquiryBtn = document.querySelector('.btn-submit');
+  if (inquiryBtn) {
+    inquiryBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      flashSuccess(inquiryBtn, "✓ Inquiry Received! We'll WhatsApp you shortly.", '#27ae60', 5000);
+    });
+  }
+
+  /* ── SMOOTH SCROLL FOR ANCHOR LINKS ── */
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+
+});
+
+</script>
+</body>
+</html>
